@@ -1,0 +1,13 @@
+# To-Do List App in C
+
+A simple command-line To-Do List application made in C.
+
+### **Features**
+- ✅ Add new tasks
+- 📋 View all tasks 
+- ❌ Delete tasks
+
+### **How to Run**
+```bash
+gcc todo.c -o todo
+./todo
